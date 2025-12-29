@@ -1,0 +1,346 @@
+StyleVibe | Fashion 2025
+
+header =
+
+container =
+
+navbar =
+
+logo = StyleVibe.
+
+
+nav-menu =
+nav-link = Home (active)
+nav-link = New Arrivals
+nav-link = Best Sellers
+nav-link = Brands
+nav-link = Contact
+
+
+nav-icons =
+icon = search
+icon = wishlist
+icon = cart
+cart-count = 2
+
+
+hamburger =
+hamburger-line
+hamburger-line
+hamburger-line
+
+
+hero =
+
+container =
+
+hero-content =
+
+hero-text =
+badge = New Season 2025
+hero-title = Collection & Style
+highlight = For Everyone
+hero-description = Discover the latest trends in fashion with our carefully curated collection designed for every style and occasion.
+hero-buttons =
+button-primary = Shop Now
+button-secondary = Explore Brands
+
+
+hero-image =
+image = images/womenf.avif
+image-blur = yes
+
+
+stats =
+stat-card =
+stat-icon = users
+stat-number = 20k+
+stat-text = Happy Customers
+
+stat-card =
+stat-icon = shopping-bag
+stat-number = 100k+
+stat-text = Happy Users
+
+stat-card =
+stat-icon = star
+stat-number = 75%+
+stat-text = Customer Satisfaction
+
+
+new-items =
+
+section =
+
+container =
+
+section-header =
+section-title = Newest Items
+section-subtitle = Fresh arrivals for the 2025 season
+
+
+product-grid =
+
+product-card =
+product-image = images/Evening.jpg
+product-tag = New
+product-name = Elegant Evening Gown
+product-price = $149.99
+
+
+product-card =
+product-image = images/Jacket.jpg
+product-tag = Bestseller
+product-name = Classic Denim Jacket
+product-price = $79.99
+
+
+product-card =
+product-image = images/Floral.jpg
+product-tag = none
+product-name = Floral Summer Dress
+product-price = $89.99
+
+
+product-card =
+product-image = images/Handbag.jpg
+product-tag = New
+product-name = Designer Handbag
+product-price = $129.99
+
+
+product-card =
+product-image = images/Sneakers.jpg
+product-tag = none
+product-name = Premium Sneakers
+product-price = $99.99
+
+
+product-card =
+product-image = images/Shirt.jpg
+product-tag = Trending
+product-name = Casual Linen Shirt
+product-price = $59.99
+
+
+brands-section =
+
+section = about
+class = brands section
+
+
+container =
+
+brands-content =
+
+brands-image =
+brands-image-src = images/main4.avif
+brands-image-alt = Fashion Lifestyle
+
+
+brands-text =
+brands-title = Top Fashion Brands in 2025
+highlight-text = 2025
+brands-subtitle = Solution Designed For All Your Needs
+
+brands-description =
+We partner with the world's leading fashion brands to bring you exclusive collections that combine luxury with comfort.
+
+brands-description =
+Experience the future of fashion with sustainable materials, innovative designs, and premium quality that lasts.
+
+highlight-keywords =
+sustainable materials
+innovative designs
+premium quality
+
+
+brands-button =
+button-text = Explore Brands
+button-link = #new-items
+
+
+best-sellers-section =
+
+section-id = best-sellers
+section-class = best-sellers section
+
+
+container =
+
+section-header =
+section-title = Best Sellers
+section-subtitle = Most loved items this season
+
+
+product-grid =
+
+product-card-1 =
+product-image-src = images/Winter.jpg
+product-image-alt = Winter Jacket
+product-tag = Best Seller
+product-name = Winter Puffer Jacket
+product-price = $119.99
+
+
+product-card-2 =
+product-image-src = images/FloralMaxiDress.jpg
+product-image-alt = Floral Maxi Dress
+product-tag = Best Seller
+product-name = Floral Maxi Dress
+product-price = $79.99
+
+
+product-card-3 =
+product-image-src = images/young-woman-wearing-trucker-hat.jpg
+product-image-alt = Urban Hoodie
+product-tag = Trending
+product-name = Urban Hoodie
+product-price = $64.99
+
+
+testimonial-section =
+
+section-class = testimonial section
+
+
+container =
+
+section-header =
+section-title = What Our Customer Says
+section-subtitle = Real stories from our community
+
+
+testimonial-card =
+
+customer-avatar =
+image-src = images/modi.png
+image-alt = Narendra Modi
+
+
+testimonial-content =
+quote =
+"I've never been more satisfied with my online shopping experience.
+The quality is exceptional and the delivery was super fast.
+Highly recommended!"
+
+customer-name = Narendra Modi
+customer-role = Fashion Influencer
+
+
+contact-section =
+
+section-id = contact
+section-class = contact section
+
+
+container =
+
+section-header =
+section-title = Contact Us
+section-subtitle = Get in touch with our team
+
+
+contact-card =
+
+contact-form =
+form-id = contactForm
+
+
+form-group-1 =
+input-type = text
+input-id = name
+label = Your Name
+
+
+form-group-2 =
+input-type = email
+input-id = email
+label = Your Email
+
+
+form-group-3 =
+textarea-id = message
+rows = 4
+label = Your Message
+
+
+submit-button =
+button-text = Send Message
+button-class = btn btn-primary
+
+
+footer-section =
+
+footer-class = footer
+
+
+container =
+
+footer-content =
+4 columns
+
+
+footer-col-1 =
+
+logo =
+StyleVibe.
+
+description =
+Bringing you the latest fashion trends from around the world
+quality, style, and affordability
+
+
+social-icons =
+Instagram
+TikTok
+Pinterest
+YouTube
+
+
+footer-col-2 =
+
+title = Quick Links
+
+links =
+Home
+New Arrivals
+Best Sellers
+Brands
+Contact
+
+
+footer-col-3 =
+
+title = Contact Info
+
+address =
+123 Fashion Ave, New York
+
+phone =
++1 (234) 567-8900
+
+email =
+hello@stylevibe.com
+
+
+footer-col-4 =
+
+title = Newsletter
+
+text =
+Subscribe for updates and exclusive offers
+
+newsletter-form =
+email-input
+submit-button (paper plane icon)
+
+
+footer-bottom =
+
+copyright =
+© 2025 StyleVibe. All rights reserved
+
+bottom-links =
+Privacy Policy
+Terms of Service
